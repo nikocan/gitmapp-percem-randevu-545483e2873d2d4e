@@ -1,0 +1,243 @@
+<!doctype html>
+<html data-gm-initial-mode="light" lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perçem Randevu</title><meta name="description" content="Hizmetinizi ve uzmanınızı seçip salon ajandasına randevu ekleyin.">
+<!-- Gitmapp hazır şablonu · Copyright (c) 2026 Gitmapp · MIT
+2025 tasarım referansı: https://github.com/Northstrix/clandestine-beauty-salon-landing-page-template
+MIT License
+
+Copyright (c) 2025 Maxim Bortnikov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<style>
+:root{--pr:#633551;--bg:#f6f5f0;--tx:#20251f;--panel:white;font-family:system-ui,sans-serif;color:var(--tx);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0}header,main,footer{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #bdbeb6;font-weight:700}
+a{color:var(--pr);padding:10px 0}h1{font-size:clamp(38px,6vw,78px);line-height:1.02;letter-spacing:-.045em;margin:16px 0}h2{font-size:22px;margin:0 0 20px}
+.hero{padding:30px 0}.hero p{max-width:64ch;line-height:1.6}.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px}
+article,form,.history{background:var(--panel);padding:clamp(16px,3vw,32px);border:1px solid #c3c6bc;border-radius:14px;min-width:0}
+label{display:grid;gap:5px;font-weight:600;font-size:14px;margin:0 0 14px}
+input,select,textarea,button{font:inherit;min-height:44px;width:100%;min-width:0;border:1px solid #767a70;border-radius:6px;padding:9px;background:white;color:#20251f}
+textarea{resize:vertical}button{font-weight:650;background:var(--pr);color:white;border:0;cursor:pointer}
+:focus-visible{outline:3px solid #145ac5;outline-offset:3px}
+.history{margin-top:24px}.history ul{padding-left:22px}.history li{padding:8px 0;white-space:pre-line;overflow-wrap:anywhere}.history img{display:block;max-height:100px;max-width:100%;margin-top:6px}footer{font-size:13px}
+@media(max-width:680px){.grid{grid-template-columns:minmax(0,1fr)}header,main,footer{padding:15px}.hero{padding:16px 0}.grid{gap:16px}}
+:root{--bg:#faf1f5}.hero{text-align:center}.hero p{margin:12px auto}.hero h1{font-family:Georgia,serif}article p{padding:18px 5px;border-bottom:1px solid #b8a0ad}
+/* Şablonun düzenlenebilir tema ve yerleşim kuralları */
+:root{--bg:#efecee;--tx:#182321;--line:color-mix(in srgb,var(--pr) 16%,white);font-family:"Inter",system-ui,sans-serif}
+header{max-width:none;padding-block:14px;padding-inline:max(20px,calc((100vw - 1120px)/2 + 32px));background:#fff;border-color:var(--line);gap:12px}
+header strong{display:flex;align-items:center;gap:10px;letter-spacing:-.025em}
+header strong::before{content:"";width:20px;height:20px;flex:none;border-radius:7px;background:var(--pr);box-shadow:inset 0 0 0 5px #fff5}
+header a{padding:8px 13px;background:#f3f5f4;border-radius:20px;text-decoration:none;text-align:center;font-size:13px}
+main{padding-top:24px}.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;justify-content:center;flex-direction:column;padding:clamp(22px,4.4vw,62px);margin:0 0 24px;border-radius:26px;background:var(--pr);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(ellipse at 100% 0%,transparent 0 26px,#fff2 27px 28px,transparent 29px 49px);mask-image:linear-gradient(90deg,transparent 45%,black)}
+.hero h1{font-size:clamp(34px,5.1vw,67px);margin:0;letter-spacing:-.06em;line-height:1.05;text-wrap:balance}
+.hero p{color:inherit;font-size:clamp(14px,1.4vw,17px);margin:12px 0 0;max-width:51ch;line-height:1.48}
+article,form,.history{border-color:var(--line);border-radius:20px;box-shadow:0 10px 32px -26px var(--pr)}
+article h2,form h2,.history h2{letter-spacing:-.035em}
+input,select,textarea{border-radius:10px;border-color:color-mix(in srgb,var(--pr) 39%,white)}
+button{border-radius:10px}button:hover{filter:brightness(.9)}
+article>ul{padding-left:20px}footer{color:var(--pr)}
+@media(max-width:680px){header{padding:11px 15px}header strong{font-size:15px}main{padding-top:14px}.hero{margin-bottom:16px;border-radius:20px}.hero h1{font-size:clamp(30px,9vw,44px)}.hero p{margin-top:9px}article,form,.history{border-radius:16px}}
+.hero{min-height:320px}.hero h1{max-width:12ch;font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em}
+@media(max-width:680px){.hero{min-height:230px}.hero h1{max-width:13ch}}
+.hero::after{background:linear-gradient(90deg,var(--pr),transparent 35%),url("https://gitmapp.com/templates/art/percem.webp") center/cover no-repeat;inset:0 0 0 49%;mask-image:none}
+.hero p{max-width:min(42ch,53%)}
+@media(max-width:680px){.hero{padding-top:134px}.hero p{max-width:none}.hero::after{inset:0 0 auto;height:144px;background:linear-gradient(0deg,var(--pr),transparent 45%),url("https://gitmapp.com/templates/art/percem.webp") center 45%/cover no-repeat}}
+</style></head>
+<body><header><strong>Perçem Randevu</strong><a href="#task">Randevu oluştur</a></header><main>
+<div class="hero"><h1>Salon ajandası</h1><p>Hizmetinizi ve uzmanınızı seçip salon ajandasına randevu ekleyin.</p></div><div class="grid"><article><h2>Hizmetler</h2><p><b>Kesim</b> · 45 dakika · 850 ₺</p><p><b>Fön</b> · 30 dakika · 450 ₺</p><p><b>Saç bakımı</b> · 60 dakika · 950 ₺</p></article>
+<form id="task"><h2>Randevu oluştur</h2><label>Hizmet<select name="service" required><option value="">Seçin</option><option>Kesim</option><option>Fön</option><option>Saç bakımı</option></select></label><label>Uzman<select name="staff" required><option value="">Seçin</option><option>Deniz</option><option>Güneş</option></select></label><label>Randevu zamanı<input name="time" type="datetime-local" required ></label><label>Müşteri adı<input name="client" type="text" required ></label><button type="submit">Randevu oluştur</button></form></div>
+<section class="history"><h2>Salon randevuları</h2><p id="empty">Henüz kayıt yok.</p><ul id="records"></ul><p role="status" id="status"></p></section>
+</main><footer>Bu cihazdaki örnek çalışma alanı</footer>
+<script>
+const form=document.querySelector("form"),list=document.querySelector("#records"),statusLine=document.querySelector("#status");
+const key="gitmapp-7904e80c-d4e2-4d3a-b134-8fe2c56600a7";let rows=[];
+try{rows=JSON.parse(localStorage.getItem(key)||"[]")}catch{}
+/* gitmapp-task-records */
+function render(){
+ list.replaceChildren();document.querySelector("#empty").hidden=rows.length>0;
+ for(const row of rows){
+  const item=document.createElement("li");item.textContent=row.text;
+  if(row.photo){const image=new Image();image.src=row.photo;image.alt="İş emri fotoğrafı";item.append(image)}
+  list.append(item);
+ }
+}
+
+form.addEventListener("submit",async event=>{
+ event.preventDefault();const data=new FormData(form);
+ const entries=[...form.querySelectorAll("[name]")].filter(el=>el.type!=="file").map(el=>el.closest("label").firstChild.textContent.trim()+" · "+String(data.get(el.name)).trim());
+ const row={text:entries.join("\n")};const file=data.get("photo");
+ if(file?.size){
+  if(file.size>350000||!["image/png","image/jpeg","image/webp"].includes(file.type)){statusLine.textContent="350 KB altında PNG, JPEG veya WebP seçin.";return}
+  try{row.photo=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(file)})}catch{statusLine.textContent="Fotoğraf okunamadı.";return}
+ }
+ rows.unshift(row);render();form.reset();
+ try{localStorage.setItem(key,JSON.stringify(rows));form.dispatchEvent(new Event("gitmapp-save"));statusLine.textContent="Kaydedildi."}
+ catch{statusLine.textContent="Bu önizlemede kayıt oluşturuldu. Cihaz depolaması kullanılamıyor."}
+});render();
+</script><
+<style data-catalog-theme>
+#gm-template-mode{position:fixed;z-index:10001;right:12px;bottom:12px;width:auto;min-height:40px;padding:7px 12px;border:1px solid #8b978b;border-radius:999px;background:#fbfaf4;color:#202821;font:600 13px system-ui;cursor:pointer}
+html[data-gm-mode=dark] #gm-template-mode{background:#242e28;color:#f0f4e9}
+html[data-gm-mode=dark]{color-scheme:dark}
+html[data-gm-mode=dark]:not([data-gm-native]){--paper:#121915;--ink:#f1f5e9;--pr:#aac599;--bg:#121915;--sf:#1e2822;--sf2:#27332c;--tx:#f1f5e9;--tx2:#d0dbcc;--tx3:#b9c7b9;--ln:#4e6052;background:#121915;color:#f1f5e9}
+html[data-gm-mode=dark]:not([data-gm-native]) :is(body,header,footer,.nav,.history,.surface,form){background-color:#18211b;color:#f1f5e9}
+html[data-gm-mode=dark]:not([data-gm-native]) :is(.surface,form,.history,input,select,textarea){border-color:#66786b}
+html[data-gm-mode=dark]:not([data-gm-native]) :is(input,select,textarea){background:#27352d;color:#f1f5e9}
+html[data-gm-mode=dark]:not([data-gm-native]) :is(.lead,small,footer,label){color:#d0dbcc}
+html[data-gm-mode=dark]:not([data-gm-native]) :is(button,.btn){background:#c7dab8;color:#19251b}
+</style>
+<script data-catalog-mode>
+(()=>{
+ const root=document.documentElement,native=document.querySelector("#th");
+ if(native)root.dataset.gmNative="";
+ const preview=window.parent!==window && document.documentElement.hasAttribute("data-gm-preview");
+ let saved;
+ if(!preview)try{saved=localStorage.getItem("gm-template-mode:"+document.title)}catch{}
+ const button=document.createElement("button");
+ button.type="button";button.id="gm-template-mode";
+ const setMode=mode=>{
+  if(mode!=="light"&&mode!=="dark")return;
+  root.dataset.gmMode=mode;
+  if(native&&root.dataset.theme!==mode)native.click();
+  const dark=mode==="dark";
+  button.textContent=dark?"Açık görünüm":"Koyu görünüm";
+  button.setAttribute("aria-pressed",String(dark));
+ };
+ setMode(saved||root.dataset.gmInitialMode||(native&&root.dataset.theme)||"light");
+ if(!native&&!preview){
+  document.body.append(button);
+  button.onclick=()=>{
+   setMode(root.dataset.gmMode==="dark"?"light":"dark");
+   try{localStorage.setItem("gm-template-mode:"+document.title,root.dataset.gmMode)}catch{}
+  };
+ }
+ if(preview)window.addEventListener("message",e=>{
+  if(e.source===parent&&e.data?.type==="gitmapp-template-mode")setMode(e.data.mode);
+ });
+})();
+</script>/body></html>
+<!-- gitmapp-design:v1 --><script type="application/json" data-gms-rules>[{"path":[{"tag":"body","classes":[],"index":1},{"tag":"main","classes":[],"index":1},{"tag":"div","classes":["grid"],"index":2},{"tag":"article","classes":[],"index":1},{"tag":"h2","classes":[],"index":1}],"original":"Hizmetler","values":{"color":"#20251F","fontSize":24}}]</script><script>(function designRuntime(rules, editing, nodePath, vectors) {
+ const sheet = document.createElement("style");
+ document.head.append(sheet);
+ let active = null, selecting = editing;
+ const original = new Map();
+ const selector = path => path.map(({tag,id,index,classes,attr})=>{
+   if(id)return tag+"#"+CSS.escape(id);
+   const names=(classes||[]).map(c=>"."+CSS.escape(c)).join("");
+   const attribute=attr?"["+CSS.escape(attr.name)+"="+CSS.escape(attr.value)+"]":"";
+   return tag+names+attribute+(index?":nth-of-type("+index+")":"");
+ }).join(" > ");
+ function labelNode(el){
+   if(!el || el.matches("input,textarea,select,canvas,video,iframe,script,style"))return null;
+   const nodes=Array.from(el.childNodes).filter(n=>n.nodeType===Node.TEXT_NODE && (n.data.trim()||original.has(n)));
+   return nodes.length===1 && nodes[0].data.length<=500 ? nodes[0] : null;
+ }
+ function applyText() {
+   for(const rule of rules) {
+     if(typeof rule.values.text!=="string") continue;
+     const node=labelNode(document.querySelector(selector(rule.path)));
+     if(node && node.data===rule.original && node.data!==rule.values.text) {
+       original.set(node,{before:node.data,after:rule.values.text}); node.data=rule.values.text;
+     }
+   }
+   for(const el of original.keys()) if(!el.isConnected) original.delete(el);
+ }
+ function render() {
+   for(const [el,value] of original) if(el.isConnected && el.textContent===value.after) el.textContent=value.before;
+   original.clear();
+   while(sheet.sheet.cssRules.length)sheet.sheet.deleteRule(sheet.sheet.cssRules.length-1);
+   for(const rule of rules) {
+     const sel=selector(rule.path), v=rule.values;
+     const style=sheet.sheet.cssRules[sheet.sheet.insertRule(sel+" {}",sheet.sheet.cssRules.length)].style;
+     for(const k of ["color","backgroundColor","fontSize","borderRadius","padding","textAlign","fontFamily","flexDirection","gap","justifyContent"]) {
+       if(v[k]===undefined) continue;
+       const prop=k.replace(/[A-Z]/g,c=>"-"+c.toLowerCase());
+       style.setProperty(prop,["padding","fontSize","borderRadius","gap"].includes(k)?v[k]+"px":v[k],"important");
+     }
+     if(rule.path.at(-1)?.tag==="body"){
+       for(const [key,token] of Object.entries({primary:"--pr",accent:"--ac",color:"--tx",backgroundColor:"--bg",fontFamily:"--font"})){
+         if(v[key])style.setProperty(token,v[key],"important");
+       }
+     }
+     if(v.flexDirection) style.setProperty("display","flex","important");
+     if(v.icon) {
+       const r=sheet.sheet.cssRules[sheet.sheet.insertRule(sel+"::before {}",sheet.sheet.cssRules.length)].style;
+       r.setProperty("content",JSON.stringify(v.icon+" "),"important");
+     }
+   }
+   applyText();
+ }
+ render();
+ new MutationObserver(()=>{if(rules.some(r=>typeof r.values.text==="string")) applyText()}).observe(document.body,{subtree:true,childList:true,characterData:true});
+ if(!editing) return;
+ const overlay=document.createElement("style");
+ overlay.textContent="[data-gms-target]{outline:2px solid #775bf5!important;outline-offset:-2px!important}";
+ document.head.append(overlay);
+ function pick(el) {
+   if(!el || !(el instanceof HTMLElement) || el===document.documentElement) return;
+   if(active) active.removeAttribute("data-gms-target");
+   active=el; active.setAttribute("data-gms-target","");
+   const s=getComputedStyle(el),label=labelNode(el);
+   const rgb=v=>{const m=v.match(/^rgb\((\d+), (\d+), (\d+)\)$/);return m?"#"+m.slice(1).map(c=>Number(c).toString(16).padStart(2,"0")).join(""):null};
+   parent.postMessage({gm:"design-pick",path:nodePath(el),tag:el.localName,label:(el.getAttribute("aria-label")||el.innerText||el.id||el.localName).trim().slice(0,70),
+     original:original.get(label)?.before??label?.data??"",leaf:!!label,
+     current:{primary:s.getPropertyValue("--pr").trim()||null,accent:s.getPropertyValue("--ac").trim()||null,color:rgb(s.color),backgroundColor:rgb(s.backgroundColor),padding:parseInt(s.paddingTop),borderRadius:parseInt(s.borderTopLeftRadius),fontSize:parseInt(s.fontSize),text:label?.data??""}},"*");
+ }
+ window.addEventListener("click",e=>{
+   if(!selecting) return;
+   e.preventDefault(); e.stopImmediatePropagation(); pick(e.target.closest("svg")?.parentElement||e.target);
+ },true);
+ window.addEventListener("message",e=>{
+   if(e.source!==parent || !e.data) return;
+   if(e.data.gm==="design-clear" && active){active.removeAttribute("data-gms-target");active=null}
+   if(e.data.gm==="design-mode") {selecting=e.data.selecting;if(!selecting&&active) active.removeAttribute("data-gms-target")}
+   if(e.data.gm==="design-export")parent.postMessage({gm:"design-vectors",snapshot:vectors()},"*");
+   if(e.data.gm==="design-restore"){const el=document.querySelector(selector(e.data.path));if(active)active.removeAttribute("data-gms-target");active=el;el?.setAttribute("data-gms-target","")}
+   if(e.data.gm==="design-page")pick(document.body);
+   if(e.data.gm==="design-sections"){
+     const nodes=[...document.querySelectorAll("main, header, nav, section, article, aside, footer, [role=tabpanel], [data-scene]")]
+       .filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility==="visible").slice(0,40);
+     parent.postMessage({gm:"design-sections",sections:nodes.map(el=>({path:nodePath(el),label:(el.getAttribute("aria-label")||el.querySelector("h1,h2,h3")?.textContent||el.id||el.localName).trim().slice(0,70)}))},"*");
+   }
+   if(e.data.gm==="design-section"){
+     const el=document.querySelector(selector(e.data.path));
+     el?.scrollIntoView({block:"start"});
+     if(el)pick(el);
+   }
+   if(e.data.gm==="design-parent" && active?.isConnected) pick(active.parentElement);
+   if(e.data.gm==="design-rules"){rules=e.data.rules;render()}
+ });
+})(JSON.parse(document.currentScript.previousElementSibling.textContent),false,function elementPath(node){
+   const parts = [];
+   while (node && node !== document.documentElement) {
+     const tag = node.localName;
+     if (node.id && document.querySelectorAll("#"+CSS.escape(node.id)).length === 1) {
+       parts.unshift({tag,id:node.id}); break;
+     }
+     let index=1;
+     for(let prev=node.previousElementSibling;prev;prev=prev.previousElementSibling) if(prev.localName===tag) index++;
+     const classes=Array.from(node.classList).filter(c=>!["active","on","open","selected","in","show","visible","focus","hover"].includes(c)).slice(0,2);
+     const key=Array.from(node.attributes).find(a=>/^(href|name|data-(id|view|nav|tab|key|action))$/.test(a.name)&&a.value&&a.value.length<=180);
+     const attr=key?{name:key.name,value:key.value}:undefined;
+     parts.unshift({tag,classes,attr,index}); node=node.parentElement;
+   }
+   return parts;
+ });</script><!-- /gitmapp-design -->
